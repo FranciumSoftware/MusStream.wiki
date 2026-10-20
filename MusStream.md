@@ -21,7 +21,7 @@ If available, you can download the deb package from the  [release page](https://
 
 ## Build from source
 
-Before starting, we assume that you have completed the [Prerequises](https://github.com/FranciumSoftware/MusStream/wiki/Prerequises)] section. To do this, here are the following states:
+Before starting, we assume that you have completed the [Prerequises](https://github.com/FranciumSoftware/MusStream/wiki/Prerequises) section. To do this, here are the following states:
 1. Clone the repo
    ```bash
    git clone https://github.com/FranciumSoftware/MusStream.git | cd MusStream
